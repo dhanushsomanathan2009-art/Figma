@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Event Registration</h1>
+        <p>Register for your favourite event</p>
+
+        <form id="registerForm">
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter phone number" required>
+
+            <label>Select Event</label>
+            <select required>
+                <option value="">Choose Event</option>
+                <option>Technical Event</option>
+                <option>Cultural Event</option>
+                <option>Workshop</option>
+            </select>
+
+            <button type="submit">Register Now</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById("registerForm")
+        .addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Registration Successful!");
+        });
+    </script>
+
+</body>
+</html>
